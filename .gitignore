@@ -1,0 +1,18 @@
+/target/
+/test-output/
+/.tools/
+/dist/
+/work/
+/models/*.rten
+/models/*.partial
+# Historical local C# build output; never ship it with the Rust module.
+**/bin/
+**/obj/
+*.user
+/native/win-x64/
+/resources/fonts/
+/resources/tessdata/*.traineddata
+
+# Rust source binaries are source code, not historical .NET build output.
+!crates/openscan-egui/src/bin/
+!crates/openscan-egui/src/bin/*.rs
